@@ -40,7 +40,7 @@ MAWIBO offers mood check-ins and trends, breathing and grounding exercises, a pr
 ## User preferences
 
 - The app name is MAWIBO; the user requested a frontend-only experience for Liberia with desktop menu and mobile tabs.
-- The user wants white surfaces, strong contrast, and restrained decoration.
+- The user wants white surfaces with strong contrast, a few green hero or content blocks, and restrained decoration.
 
 ## Gotchas
 

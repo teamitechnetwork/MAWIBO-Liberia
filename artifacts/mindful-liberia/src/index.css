@@ -972,14 +972,13 @@ body { background: #fff; color: #18372b; }
 .button-primary { background: #1e6248; color: #fff; }
 .button-primary:hover:not(:disabled) { background: #174b38; }
 .button-secondary { background: #fff; color: #1e6248; border: 1px solid #82978a; }
-.welcome-banner { background: #fff; color: #18372b; border: 1px solid #d5ded8; border-radius: 15px; }
+.welcome-banner { background: #1e6248; color: #fff; border: 0; border-radius: 15px; }
 .welcome-banner::before, .welcome-banner::after,
 .sun-art, .banner-ornament { display: none; }
-.welcome-copy h1 { color: #18372b; }
-.light-eyebrow { color: #445a4c; }
+.welcome-copy h1 { color: #fff; }
+.light-eyebrow { color: #e3f0e8; }
 .welcome-copy p { color: #f1f7f3; }
-.welcome-copy p { color: #3f5549; }
-.banner-link { background: #1e6248; color: #fff; }
+.banner-link { background: #f1c75b; color: #243d2d; }
 .card { border-radius: 14px; }
 .mood-choice:hover, .mood-choice.chosen { background: #f0f5f1; border-color: #879c8e; color: #18372b; }
 .mood-low .mood-orb, .history-dot.mood-low { background: #bd553a; color: #fff; }
@@ -1000,6 +999,9 @@ body { background: #fff; color: #18372b; }
 .path-card:hover { box-shadow: none; transform: translateY(-2px); }
 .path-card h3, .path-action, .path-icon, .peach .path-icon, .gold .path-icon { color: #1e6248; }
 .path-icon { background: #edf4ef; }
+.path-card.teal { background: #1e6248; border-color: #1e6248; }
+.path-card.teal h3, .path-card.teal p, .path-card.teal .path-number, .path-card.teal .path-action { color: #fff; }
+.path-card.teal .path-icon { color: #1e6248; background: #fff; }
 .safety-strip, .learn-intro, .learn-foot, .support-disclosure,
 .privacy-banner, .settings-aside, .journal-aside, .practice-aside {
   background: #fff;
