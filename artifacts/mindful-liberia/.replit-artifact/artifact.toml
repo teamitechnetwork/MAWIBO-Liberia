@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "MAWIBO"
+description = "MAWIBO is a responsive mental wellness companion for people in Liberia, with mood check-ins, guided practices, journaling, learning, and general support guidance. Frontend-only prototype."
+version = "1.0.0"
+id = "artifacts/mindful-liberia"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 20723
+
+[services.development]
+run = "pnpm --filter @workspace/mindful-liberia run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/mindful-liberia", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/mindful-liberia/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "20723"
+BASE_PATH = "/"
